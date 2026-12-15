@@ -1,0 +1,11 @@
+term,odds_ratio,ci_low,ci_high,p_value
+Material: Composite B vs Composite A,1.999,1.011,3.953,0.0465
+Material: Glass ionomer vs Composite A,3.408,1.718,6.76,0.0005
+Procedure: Class II vs Class I,0.963,0.511,1.815,0.9072
+Procedure: Class V vs Class I,1.196,0.596,2.4,0.6144
+Tooth: Premolar vs Molar,0.822,0.463,1.457,0.5013
+Tooth: Anterior vs Molar,0.174,0.061,0.501,0.0012
+Operator experience: 5-15 years vs Under 5 years,0.803,0.429,1.502,0.4922
+Operator experience: Over 15 years vs Under 5 years,0.642,0.32,1.286,0.2112
+Patient age (per +1 SD = 14.6 years),1.146,0.88,1.492,0.3135
+Cavity size (per +1 SD = 1.7 mm),1.914,1.465,2.501,0.0
